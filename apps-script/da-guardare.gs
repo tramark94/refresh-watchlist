@@ -29,14 +29,15 @@ const CANALI = [
   { nome: 'Francesco Costa', id: 'UCWIkgZzXznmBgU9uQsvjZAQ' },
   { nome: 'I Termosifoni', id: 'UCIASBGI8NRtvyvcDewznHXw' },
   { nome: 'Il Matthew del Tubo', id: 'UCpF62eV02XJpqJxBZAcsDCw' },
+  { nome: 'iStorica', id: 'UC8lhd5Cni39Z1976nO_CuJg' },
   { nome: 'Kurzgesagt', id: 'UCsXVk37bltHxD1rDPwtNM8Q' },
   { nome: 'Luca Perri', id: 'UCyHaMPx0k-TY4gyqmRT23Vg' },
   { nome: 'My Name Is Andong', id: 'UCyEA3vUnlpg0xzkECEq1rOA' },
   { nome: 'Parliamo di Videogiochi', id: 'UChQlb1CdktgAt4k7U0TqisQ' },
   { nome: 'Power Pizza', id: 'UC3Mr_B43ZHl-jHRYcgxuRFA', filtro: /PPP\s*\d+/ }, // solo puntate del podcast
   { nome: 'Pratt', id: 'UC9pjLoZGrwLu9KqKw9znE1A' },
-  { nome: 'Slimdogs', id: 'UCX2X-MpokMoIyGdbiGwzPew', filtro: /disastr[oi] produttiv|la scienza di/i },
-  { nome: 'Gaming Dogs', id: 'UClhYfl7drwcs2VDJ6F8JaTA', filtro: /la scienza di/i },
+  { nome: 'Slimdogs', id: 'UCX2X-MpokMoIyGdbiGwzPew' },
+  { nome: 'Gaming Dogs', id: 'UClhYfl7drwcs2VDJ6F8JaTA' },
   { nome: 'Veritasium', id: 'UCHnyfMqiRRG1u-2MsSQLbXA' },
   { nome: 'xisumasays', id: 'UCm6yD26HlafzqNlYaK7uEaA' },
   { nome: 'xisumavoid', id: 'UCU9pX8hKcrx06XfOB-VQLdw', playlist: 'PL7VmhWGNRxKixIX8tWEQn-BnYKE9AaAXk' }, // Minecraft Updates
