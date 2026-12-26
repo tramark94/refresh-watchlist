@@ -27,6 +27,8 @@ const CANALI = [
   { nome: 'Cydonia', id: 'UClVZYutBmlVLvmGw27hL_9Q' },
   { nome: 'EthosLab', id: 'UCFKDEp9si4RmHFWJW1vYsMA', playlist: 'PLaAVDbMg_XArcet5lwcRo12Fh9JrGKydh' },  // Etho Plays Minecraft S2
   { nome: 'Francesco Costa', id: 'UCWIkgZzXznmBgU9uQsvjZAQ' },
+  { nome: 'Gaming Dogs', id: 'UClhYfl7drwcs2VDJ6F8JaTA' },
+  { nome: 'hbomberguy', id: 'UClt01z1wHHT7c5lKcU8pxRQ' },
   { nome: 'I Termosifoni', id: 'UCIASBGI8NRtvyvcDewznHXw' },
   { nome: 'Il Matthew del Tubo', id: 'UCpF62eV02XJpqJxBZAcsDCw' },
   { nome: 'iStorica', id: 'UC8lhd5Cni39Z1976nO_CuJg' },
@@ -37,7 +39,6 @@ const CANALI = [
   { nome: 'Power Pizza', id: 'UC3Mr_B43ZHl-jHRYcgxuRFA', filtro: /PPP\s*\d+/ }, // solo puntate del podcast
   { nome: 'Pratt', id: 'UC9pjLoZGrwLu9KqKw9znE1A' },
   { nome: 'Slimdogs', id: 'UCX2X-MpokMoIyGdbiGwzPew' },
-  { nome: 'Gaming Dogs', id: 'UClhYfl7drwcs2VDJ6F8JaTA' },
   { nome: 'Veritasium', id: 'UCHnyfMqiRRG1u-2MsSQLbXA' },
   { nome: 'xisumasays', id: 'UCm6yD26HlafzqNlYaK7uEaA' },
   { nome: 'xisumavoid', id: 'UCU9pX8hKcrx06XfOB-VQLdw', playlist: 'PL7VmhWGNRxKixIX8tWEQn-BnYKE9AaAXk' }, // Minecraft Updates
