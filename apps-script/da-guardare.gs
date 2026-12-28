@@ -92,10 +92,11 @@ function yt_(metodo, risorsa, params, body) {
 
 // ---------- logica ----------
 
-/** Passo 2: crea il controllo automatico ogni ora. */
+/** Passo 2: crea il controllo automatico ogni ora, circa al minuto 35 (Google ammette +/- 15 minuti). */
 function installa() {
-  ScriptApp.getProjectTriggers().forEach(t => ScriptApp.deleteTrigger(t));
-  ScriptApp.newTrigger('aggiorna').timeBased().everyHours(1).create();
+  const vecchi = ScriptApp.getProjectTriggers();
+  ScriptApp.newTrigger('aggiorna').timeBased().everyHours(1).nearMinute(35).create();
+  vecchi.forEach(t => ScriptApp.deleteTrigger(t));
   aggiorna();
 }
 
