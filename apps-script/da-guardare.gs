@@ -31,6 +31,7 @@ const CANALI = [
   { nome: 'hbomberguy', id: 'UClt01z1wHHT7c5lKcU8pxRQ' },
   { nome: 'I Termosifoni', id: 'UCIASBGI8NRtvyvcDewznHXw' },
   { nome: 'Il Matthew del Tubo', id: 'UCpF62eV02XJpqJxBZAcsDCw' },
+  { nome: 'ilGattoSulTubo', id: 'UCNghxT0aJG9MAuZckBERT6A' },
   { nome: 'iStorica', id: 'UC8lhd5Cni39Z1976nO_CuJg' },
   { nome: 'Kurzgesagt', id: 'UCsXVk37bltHxD1rDPwtNM8Q' },
   { nome: 'Luca Perri', id: 'UCyHaMPx0k-TY4gyqmRT23Vg' },
